@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:id="@+id/cl_container"
+    android:layout_height="36dp"
+    tools:ignore="SpUsage">
+
+    <androidx.appcompat.widget.AppCompatImageView
+        android:id="@+id/iv_line"
+        android:layout_width="match_parent"
+        android:layout_height="1.2dp"
+        android:src="@color/line_color"
+        app:layout_constraintBottom_toBottomOf="parent" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="horizontal"
+        android:gravity="center_vertical">
+
+        <TextView
+            android:id="@+id/tv_time"
+            android:layout_width="0dp"
+            android:layout_weight="1"
+            android:layout_height="wrap_content"
+            android:fontFamily="@font/dm_sans"
+            android:gravity="center"
+            android:textColor="@color/text_default"
+            android:textSize="13dp"
+            tools:text="25 Jan" />
+
+        <TextView
+            android:id="@+id/tv_voltage"
+            android:layout_width="0dp"
+            android:layout_weight="1"
+            android:layout_height="wrap_content"
+            android:fontFamily="@font/dm_sans"
+            android:gravity="center"
+            android:textColor="@color/text_default"
+            android:textSize="13dp"
+            tools:text="220.0" />
+
+        <TextView
+            android:id="@+id/tv_current"
+            android:layout_width="0dp"
+            android:layout_weight="1"
+            android:layout_height="wrap_content"
+            android:fontFamily="@font/dm_sans"
+            android:gravity="center"
+            android:textColor="@color/text_default"
+            android:textSize="13dp"
+            tools:text="10.0" />
+
+        <TextView
+            android:id="@+id/tv_frequency"
+            android:layout_width="0dp"
+            android:layout_weight="1"
+            android:layout_height="wrap_content"
+            android:fontFamily="@font/dm_sans"
+            android:gravity="center"
+            android:textColor="@color/text_default"
+            android:textSize="13dp"
+            tools:text="60.0" />
+
+        <TextView
+            android:id="@+id/tv_energy"
+            android:layout_width="0dp"
+            android:layout_weight="1"
+            android:layout_height="wrap_content"
+            android:fontFamily="@font/dm_sans"
+            android:gravity="center"
+            android:textColor="@color/text_default"
+            android:textSize="13dp"
+            tools:text="768" />
+
+    </LinearLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

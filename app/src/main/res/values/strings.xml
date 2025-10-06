@@ -1,0 +1,116 @@
+<resources>
+    <string name="app_name">PH Meter</string>
+    <string name="app_description">PH Monitor</string>
+
+    <string name="loc_permission_rationale">PH Meter needs location access to easily find nearby devices.</string>
+    <string name="no_location_rationale">PH Meter cannot run without location permission.</string>
+
+    <string name="close">Close</string>
+    <string name="exit">Exit</string>
+    <string name="allow">Allow</string>
+    <string name="not_now">Not now</string>
+    <string name="continues">Continue</string>
+
+    <string name="updating_data">Updating data...</string>
+    <string name="downloading_data">Downloading data...</string>
+
+    <string name="connect">Connect</string>
+    <string name="disconnect">Disconnect</string>
+    <string name="connected">Connected</string>
+    <string name="disconnected">Disconnected</string>
+
+    <string name="sensor">Sensor</string>
+    <string name="control">Control</string>
+    <string name="alarm">Alarm</string>
+    <string name="setting">Setting</string>
+
+    <string name="minute_format">%1$d minute</string>
+    <string name="positive_minute_format">+%1$d minute</string>
+    <string name="minutes_format">%1$d minutes</string>
+    <string name="positive_minutes_format">+%1$d minutes</string>
+    <string name="elevation_format">%1$d masl</string>
+
+    <string name="latitude_north">N</string>
+    <string name="latitude_south">S</string>
+    <string name="longitude_east">E</string>
+    <string name="longitude_west">W</string>
+
+    <string name="date_and_time">Date &amp; Time</string>
+    <string name="time">Time</string>
+    <string name="date">Date</string>
+    <string name="about">About</string>
+    <string name="security">Security</string>
+    <string name="version">Version</string>
+
+    <string name="invalid_time">--:--</string>
+    <string name="inactive">Inactive</string>
+
+    <string name="find_device">Find Device</string>
+    <string name="device_not_connected">Device is not connected</string>
+    <string name="cannot_connect_to_device">Cannot connect to the device</string>
+    <string name="updated_successfully">Updated successfully</string>
+    <string name="save">Save</string>
+    <string name="wifi">WiFi</string>
+    <string name="ssid">SSID</string>
+    <string name="password">Password</string>
+    <string name="use_system_time">Use system time</string>
+    <string name="available_devices">Available Devices</string>
+    <string name="no_devices_found">No devices found</string>
+    <string name="connect_device">Connect Device</string>
+    <string name="enter_password">Enter password.</string>
+    <string name="device_connection_lost">" The connection to the device has been lost"</string>
+
+    <string name="symbol_lowest">L</string>
+    <string name="symbol_highest">H</string>
+    <string name="lowest">Lowest</string>
+    <string name="highest">Highest</string>
+    <string name="auto">Auto</string>
+    <string name="manual">Manual</string>
+    <string name="auto_symbol">A</string>
+    <string name="manual_symbol">M</string>
+    <string name="less_than_symbol">&lt;</string>
+    <string name="more_than_symbol">&gt;</string>
+    <string name="less_than_equal_symbol">≤</string>
+    <string name="more_than_equal_symbol">≥</string>
+    <string name="required">Required</string>
+    <string name="optional">Optional</string>
+    <string name="trigger">Trigger</string>
+    <string name="required_symbol">R</string>
+    <string name="optional_symbol">O</string>
+    <string name="name">Name</string>
+    <string name="is_within_range">Is within range</string>
+    <string name="set_as_active">Set as active</string>
+    <string name="edit_alarm">Edit Alarm</string>
+    <string name="new_alarm">New Alarm</string>
+    <string name="choose_sensor">Choose Sensor</string>
+    <string name="mode">Mode</string>
+    <string name="conditions">Conditions</string>
+    <string name="edit_relay">Edit Relay</string>
+    <string name="on">ON</string>
+    <string name="off">OFF</string>
+    <string name="is_required">Is required</string>
+    <string name="done">Done</string>
+    <string name="edit_condition">Edit Condition</string>
+    <string name="new_condition">New Condition</string>
+    <string name="delete">Delete</string>
+    <string name="voltage_unit_symbol">V</string>
+    <string name="current_unit_symbol">A</string>
+    <string name="frequency_unit_symbol">Hz</string>
+    <string name="energy_unit_symbol">kWh</string>
+    <string name="simulate">Simulate</string>
+    <string name="no_data">Tidak ada data</string>
+    <string name="voltage">Voltage</string>
+    <string name="current">Current</string>
+    <string name="frequency">Freq.</string>
+    <string name="energy">Energy</string>
+    <string name="data">Data</string>
+    <string name="choose_date">Choose Date</string>
+    <string name="day">Day</string>
+    <string name="month">Month</string>
+    <string name="year">Year</string>
+    <string name="all">All</string>
+    <string name="ph">pH</string>
+    <string name="down">Down</string>
+    <string name="up">Up</string>
+    <string name="save_password">Save password</string>
+</resources>
